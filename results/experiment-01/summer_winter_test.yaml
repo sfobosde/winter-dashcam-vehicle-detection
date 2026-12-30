@@ -1,0 +1,8 @@
+{
+  "path": "C:/projects/winter-dashcam-vehicle-detectio/results/experiment-01",
+  "train": "images/summer_winter",
+  "val": "images/winter_test",
+  "names": [
+    "car"
+  ]
+}

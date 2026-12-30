@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Локальные данные исследования
+*.[mM][pP]4
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+/dataset.zip
+/tools/yolo-env/
+/tools/label-env/
+*.cache
